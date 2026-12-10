@@ -214,8 +214,6 @@ logger:
   Fixed: `translations/en.json` aligned with the English source `strings.json` (20 extra_{i}_* keys were missing)
 - 清理：ruff 告警清零（import 排序、`int | float` 注解、否定条件直返）  
   Chores: ruff warnings cleared (import order, `int | float` annotation, direct negated return)
-- 评估记录：V2.0 重构（223f7b6）已移除审查报告 §三 低-2 所指的 `current_mode()` 死代码，该项闭环  
-  Note: the `current_mode()` dead code flagged by the audit (report §3 low-2) was already removed in the V2.0 rewrite — item closed
 
 ### 2.0.0 / 2.0.1（2026-09-05/07 审计修复批次）
 - trigger_time 带默认值、迁移链清理、翻译补齐等审计修复；2.0.1 为停止防护 hotfix  
